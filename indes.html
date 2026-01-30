@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+  <header>
+    <h1>Smart Quiz</h1>
+    <div class="top-info">
+      <span id="timer">⏱ 15s</span>
+      <span id="progress">1 / 5</span>
+    </div>
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+  </header>
+
+  <main>
+    <h2 id="question">Question text</h2>
+
+    <div class="options">
+      <button class="option">Option 1</button>
+      <button class="option">Option 2</button>
+      <button class="option">Option 3</button>
+      <button class="option">Option 4</button>
+    </div>
+  </main>
+
+  <footer>
+    <button id="nextBtn">Next</button>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
